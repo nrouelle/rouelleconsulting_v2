@@ -10,7 +10,7 @@ const articleJsonLd = {
   image: 'https://www.rouelleconsulting.fr/og-image.jpg',
   url: 'https://www.rouelleconsulting.fr/quand-refondre-application-metier.html',
   datePublished: '2026-11-03',
-  dateModified: '2026-11-05',
+  dateModified: '2026-11-30',
   author: {
     '@type': 'Person',
     '@id': 'https://www.rouelleconsulting.fr/#person',
@@ -105,7 +105,7 @@ const breadcrumbJsonLd = {
 >
   <Fragment slot="head">
     <meta property="article:published_time" content="2026-11-03" />
-    <meta property="article:modified_time" content="2026-11-05" />
+    <meta property="article:modified_time" content="2026-11-30" />
     <meta property="article:author" content="https://www.rouelleconsulting.fr/developpeuse-freelance-lyon.html" />
     <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
     <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
@@ -303,6 +303,34 @@ const breadcrumbJsonLd = {
                 </tr>
               </tbody>
             </table>
+          </div>
+
+          <div class="article-example">
+            <h3>Exemple terrain — Repenser l'écran de suivi des vagues</h3>
+            <p>
+              Sur une application logistique, l'écran de suivi des vagues
+              affichait tellement de colonnes qu'il fallait faire défiler le
+              tableau horizontalement pour retrouver les informations importantes.
+              J'ai proposé un nouvel écran qui mettait en avant les quatre ou
+              cinq informations essentielles au suivi quotidien. Un bouton
+              permettait d'accéder au détail au besoin.
+            </p>
+            <p>
+              <strong>Créer ce second écran a demandé peu de travail supplémentaire.</strong>{' '}
+              La logique métier était déjà en place. J'ai donc pu la réutiliser
+              et concentrer le développement sur l'affichage. L'ancien écran est
+              resté accessible pendant l'essai, au cas où la nouvelle présentation
+              ne conviendrait pas.
+            </p>
+            <p>
+              Lors d'un essai d'une journée sur un site client, nous avons vérifié
+              l'import, le lancement et le suivi des vagues. Deux mois plus tard,
+              le nouvel écran a été mis en production.
+            </p>
+            <p>
+              <strong>Si la difficulté vient de l'affichage et que les règles métier
+              répondent toujours au besoin, moderniser l'écran peut suffire.</strong>
+            </p>
           </div>
 
           <p>
