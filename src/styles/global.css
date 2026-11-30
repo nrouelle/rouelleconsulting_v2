@@ -1103,7 +1103,8 @@ p {
   min-width: 0;
 }
 
-blockquote {
+blockquote,
+.article-example {
   margin: 28px 0;
   padding: 18px 24px;
   border-left: 4px solid var(--citron);
@@ -1114,11 +1115,13 @@ blockquote {
   font-style: normal;
 }
 
-blockquote p {
+blockquote p,
+.article-example p {
   color: var(--text);
 }
 
-blockquote p:last-child {
+blockquote p:last-child,
+.article-example p:last-child {
   margin-bottom: 0;
 }
 
