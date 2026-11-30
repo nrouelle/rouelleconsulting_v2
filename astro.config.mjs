@@ -19,6 +19,9 @@ const sitemapMeta = {
   '/reproduire-outil-existant': { priority: 0.6, changefreq: 'monthly' },
   '/feature-first': { priority: 0.6, changefreq: 'monthly' },
   '/ia-quotidien-developpeuse': { priority: 0.6, changefreq: 'monthly' },
+  '/plateforme-suivi-activite': { priority: 0.6, changefreq: 'monthly' },
+  '/portail-clients': { priority: 0.6, changefreq: 'monthly' },
+  '/outil-planification-equipes': { priority: 0.6, changefreq: 'monthly' },
   '/mentions-legales': { priority: 0.1, changefreq: 'yearly' },
 };
 

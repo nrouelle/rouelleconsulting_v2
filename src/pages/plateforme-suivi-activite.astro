@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Accueil', item: 'https://www.rouelleconsulting.fr/' },
+    { '@type': 'ListItem', position: 2, name: 'Exemples de solutions', item: 'https://www.rouelleconsulting.fr/#realisations' },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: "Plateforme de suivi d'activité",
+      item: 'https://www.rouelleconsulting.fr/plateforme-suivi-activite.html',
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Exemple de plateforme de suivi d'activité — Rouelle Consulting"
+  description="Exemple de solution métier pour suivre le traitement des commandes, centraliser les informations et rendre les erreurs plus faciles à comprendre."
+  canonicalPath="/plateforme-suivi-activite.html"
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+  </Fragment>
+
+  <article class="article-page">
+    <header class="article-header">
+      <div class="container article-header-inner">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="/">Accueil</a>
+          <span>/</span>
+          <a href="/#realisations">Exemples de solutions</a>
+          <span>/</span>
+          <span class="breadcrumb-current">Suivi d'activité</span>
+        </nav>
+
+        <span class="category-badge">Exemple de solution</span>
+        <h1>Suivre le traitement des commandes dans un seul outil</h1>
+        <p class="article-intro">
+          Quand les informations d'une commande sont dispersées, savoir où en est
+          son traitement et comprendre ce qui bloque peut devenir compliqué.
+          Une plateforme de suivi peut réunir ces informations et rendre les
+          erreurs plus lisibles pour les équipes.
+        </p>
+        <p class="article-meta">Illustration d'un besoin possible, pas un cas client réalisé.</p>
+      </div>
+    </header>
+
+    <div class="container article-layout">
+      <aside class="article-toc">
+        <p class="article-toc-label">Dans cet exemple</p>
+        <ol>
+          <li><a href="#besoin"><span class="toc-number">01</span><span>Le besoin</span></a></li>
+          <li><a href="#solution"><span class="toc-number">02</span><span>La solution envisageable</span></a></li>
+          <li><a href="#cadrage"><span class="toc-number">03</span><span>Les points à cadrer</span></a></li>
+        </ol>
+      </aside>
+
+      <details class="article-toc-mobile">
+        <summary>Dans cet exemple</summary>
+        <ol>
+          <li><a href="#besoin"><span class="toc-number">01</span><span>Le besoin</span></a></li>
+          <li><a href="#solution"><span class="toc-number">02</span><span>La solution envisageable</span></a></li>
+          <li><a href="#cadrage"><span class="toc-number">03</span><span>Les points à cadrer</span></a></li>
+        </ol>
+      </details>
+
+      <div class="article-content">
+        <section>
+          <h2 id="besoin">Voir où en est chaque commande</h2>
+          <p>
+            Une équipe qui traite des commandes a besoin de retrouver rapidement
+            les informations utiles et de comprendre les prochaines étapes. Si
+            le suivi repose sur plusieurs fichiers ou échanges, les mises à jour
+            peuvent être difficiles à retrouver.
+          </p>
+          <p>
+            L'enjeu d'un outil dédié serait de donner une vue plus claire du
+            traitement en cours, sans imposer aux équipes une manière de
+            travailler qui ne correspond pas à leur activité.
+          </p>
+        </section>
+
+        <section>
+          <h2 id="solution">Rendre les étapes et les erreurs compréhensibles</h2>
+          <p>
+            Une plateforme pourrait rassembler les informations nécessaires au
+            suivi des commandes et montrer leur état d'avancement. Lorsqu'une
+            donnée est manquante ou qu'une étape ne peut pas aboutir, l'outil
+            pourrait expliquer ce qui pose problème et indiquer quoi vérifier.
+          </p>
+          <p>
+            La forme exacte du suivi, les informations affichées et les actions
+            possibles dépendraient des règles métier définies avec les personnes
+            qui traitent les commandes.
+          </p>
+        </section>
+
+        <section>
+          <h2 id="cadrage">Partir du fonctionnement réel</h2>
+          <p>
+            Avant de concevoir les écrans, il faudrait comprendre le parcours
+            d'une commande, les cas qui demandent une vérification et les erreurs
+            les plus difficiles à interpréter aujourd'hui.
+          </p>
+          <p>
+            Ces échanges permettraient de définir un premier périmètre utile,
+            puis de choisir les indicateurs et automatismes qui ont réellement
+            leur place dans l'application.
+          </p>
+        </section>
+
+        <section class="article-conclusion">
+          <h2>Un besoin similaire dans votre activité ?</h2>
+          <p>
+            Nous pouvons commencer par regarder comment les commandes sont
+            traitées aujourd'hui et ce qui aiderait vos équipes au quotidien.
+          </p>
+          <a href="/#contact" class="button">Parlons de votre besoin</a>
+        </section>
+      </div>
+    </div>
+  </article>
+</BaseLayout>
