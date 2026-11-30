@@ -1,0 +1,126 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Accueil', item: 'https://www.rouelleconsulting.fr/' },
+    { '@type': 'ListItem', position: 2, name: 'Exemples de solutions', item: 'https://www.rouelleconsulting.fr/#realisations' },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: "Outil de planification des équipes",
+      item: 'https://www.rouelleconsulting.fr/outil-planification-equipes.html',
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Exemple d'outil de planification des équipes — Rouelle Consulting"
+  description="Exemple d'application de planification pour organiser les rotations des employés et donner aux équipes une meilleure visibilité sur leur planning."
+  canonicalPath="/outil-planification-equipes.html"
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+  </Fragment>
+
+  <article class="article-page">
+    <header class="article-header">
+      <div class="container article-header-inner">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="/">Accueil</a>
+          <span>/</span>
+          <a href="/#realisations">Exemples de solutions</a>
+          <span>/</span>
+          <span class="breadcrumb-current">Planification des équipes</span>
+        </nav>
+
+        <span class="category-badge">Exemple de solution</span>
+        <h1>Planifier les rotations des employés avec plus de visibilité</h1>
+        <p class="article-intro">
+          Organiser les rotations des employés demande une vue claire des
+          affectations prévues. Un outil de planification peut aider à construire
+          les plannings, à les partager avec les personnes concernées et à les
+          ajuster lorsque l'organisation évolue.
+        </p>
+        <p class="article-meta">Illustration d'un besoin possible, pas un cas client réalisé.</p>
+      </div>
+    </header>
+
+    <div class="container article-layout">
+      <aside class="article-toc">
+        <p class="article-toc-label">Dans cet exemple</p>
+        <ol>
+          <li><a href="#besoin"><span class="toc-number">01</span><span>Le besoin</span></a></li>
+          <li><a href="#planning"><span class="toc-number">02</span><span>Un planning partagé</span></a></li>
+          <li><a href="#cadrage"><span class="toc-number">03</span><span>Les règles à définir</span></a></li>
+        </ol>
+      </aside>
+
+      <details class="article-toc-mobile">
+        <summary>Dans cet exemple</summary>
+        <ol>
+          <li><a href="#besoin"><span class="toc-number">01</span><span>Le besoin</span></a></li>
+          <li><a href="#planning"><span class="toc-number">02</span><span>Un planning partagé</span></a></li>
+          <li><a href="#cadrage"><span class="toc-number">03</span><span>Les règles à définir</span></a></li>
+        </ol>
+      </details>
+
+      <div class="article-content">
+        <section>
+          <h2 id="besoin">Organiser les rotations des employés</h2>
+          <p>
+            Lorsque les équipes alternent entre plusieurs créneaux ou affectations,
+            il faut pouvoir savoir qui intervient, à quel moment et selon quelle
+            organisation. Un outil adapté peut rendre cette répartition plus
+            visible et faciliter les ajustements.
+          </p>
+          <p>
+            Le planning doit refléter les règles réellement appliquées dans
+            l'entreprise, plutôt que de contraindre l'équipe à un modèle générique.
+          </p>
+        </section>
+
+        <section>
+          <h2 id="planning">Un planning lisible et partagé</h2>
+          <p>
+            Une application pourrait présenter les rotations sur une période
+            définie, avec une lecture adaptée aux personnes qui organisent le
+            travail comme à celles qui consultent leur planning.
+          </p>
+          <p>
+            En fonction des besoins, elle pourrait aussi signaler les éléments à
+            vérifier lors d'un changement. Les vues, notifications ou règles
+            automatiques seraient choisies après avoir compris la façon dont les
+            plannings sont construits aujourd'hui.
+          </p>
+        </section>
+
+        <section>
+          <h2 id="cadrage">Commencer par les règles de planification</h2>
+          <p>
+            Les rotations peuvent dépendre de contraintes propres à chaque équipe.
+            Il faudrait donc préciser les périodes concernées, les rôles à couvrir,
+            les personnes qui préparent ou valident le planning et la manière dont
+            les modifications sont communiquées.
+          </p>
+          <p>
+            Ce cadrage permettrait de retenir un premier périmètre compréhensible
+            et de vérifier qu'il correspond aux pratiques quotidiennes.
+          </p>
+        </section>
+
+        <section class="article-conclusion">
+          <h2>Votre planning repose encore sur des fichiers ou des échanges ?</h2>
+          <p>
+            Nous pouvons examiner ensemble vos règles de rotation et identifier
+            ce qu'un outil dédié simplifierait réellement.
+          </p>
+          <a href="/#contact" class="button">Parlons de votre besoin</a>
+        </section>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

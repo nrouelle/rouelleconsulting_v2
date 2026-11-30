@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Accueil', item: 'https://www.rouelleconsulting.fr/' },
+    { '@type': 'ListItem', position: 2, name: 'Exemples de solutions', item: 'https://www.rouelleconsulting.fr/#realisations' },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Portail clients',
+      item: 'https://www.rouelleconsulting.fr/portail-clients.html',
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Exemple de portail client — Rouelle Consulting"
+  description="Exemple de portail client pour donner accès aux informations et documents utiles dans un espace adapté aux échanges avec votre entreprise."
+  canonicalPath="/portail-clients.html"
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+  </Fragment>
+
+  <article class="article-page">
+    <header class="article-header">
+      <div class="container article-header-inner">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="/">Accueil</a>
+          <span>/</span>
+          <a href="/#realisations">Exemples de solutions</a>
+          <span>/</span>
+          <span class="breadcrumb-current">Portail clients</span>
+        </nav>
+
+        <span class="category-badge">Exemple de solution</span>
+        <h1>Un portail pour retrouver les informations et documents clients</h1>
+        <p class="article-intro">
+          Un portail client peut réunir, dans un espace en ligne, les informations
+          et les documents qu'une entreprise souhaite rendre accessibles à ses
+          clients. L'objectif : faciliter la consultation et rendre les échanges
+          plus simples.
+        </p>
+        <p class="article-meta">Illustration d'un besoin possible, pas un cas client réalisé.</p>
+      </div>
+    </header>
+
+    <div class="container article-layout">
+      <aside class="article-toc">
+        <p class="article-toc-label">Dans cet exemple</p>
+        <ol>
+          <li><a href="#besoin"><span class="toc-number">01</span><span>Le besoin</span></a></li>
+          <li><a href="#espace"><span class="toc-number">02</span><span>L'espace client</span></a></li>
+          <li><a href="#cadrage"><span class="toc-number">03</span><span>Les points à cadrer</span></a></li>
+        </ol>
+      </aside>
+
+      <details class="article-toc-mobile">
+        <summary>Dans cet exemple</summary>
+        <ol>
+          <li><a href="#besoin"><span class="toc-number">01</span><span>Le besoin</span></a></li>
+          <li><a href="#espace"><span class="toc-number">02</span><span>L'espace client</span></a></li>
+          <li><a href="#cadrage"><span class="toc-number">03</span><span>Les points à cadrer</span></a></li>
+        </ol>
+      </details>
+
+      <div class="article-content">
+        <section>
+          <h2 id="besoin">Donner accès aux bonnes informations</h2>
+          <p>
+            Les clients peuvent avoir besoin de consulter des informations ou de
+            récupérer des documents sans devoir les redemander à chaque fois.
+            Un portail dédié permettrait de regrouper ces contenus dans un même
+            espace, plutôt que de les laisser dispersés dans les échanges.
+          </p>
+          <p>
+            Les informations à rendre disponibles varient selon l'activité :
+            elles doivent être définies à partir des questions et démarches que
+            les clients ont réellement.
+          </p>
+        </section>
+
+        <section>
+          <h2 id="espace">Un espace adapté aux échanges avec vos clients</h2>
+          <p>
+            Selon le besoin, l'espace pourrait présenter les informations
+            pertinentes pour chaque client et organiser les documents pour
+            qu'ils soient faciles à retrouver. La navigation et le vocabulaire
+            seraient conçus pour les personnes qui utilisent le portail, pas
+            uniquement pour les équipes internes.
+          </p>
+          <p>
+            Les règles d'accès, les types de documents et leur cycle de mise à
+            jour seraient définis avec l'entreprise avant de concevoir le
+            fonctionnement de l'espace.
+          </p>
+        </section>
+
+        <section>
+          <h2 id="cadrage">Définir le périmètre avec les équipes</h2>
+          <p>
+            Pour cadrer un portail, il faut identifier les demandes récurrentes,
+            les données consultables et les personnes autorisées à y accéder.
+            Il faut aussi préciser qui maintient les informations et comment
+            elles restent à jour.
+          </p>
+          <p>
+            Ces réponses permettent de construire une première version claire,
+            sans ajouter de fonctionnalités qui ne répondent pas à un usage
+            concret.
+          </p>
+        </section>
+
+        <section class="article-conclusion">
+          <h2>Vos clients cherchent souvent les mêmes informations ?</h2>
+          <p>
+            Un premier échange peut aider à distinguer ce qui mérite un portail
+            de ce qui peut rester dans vos outils actuels.
+          </p>
+          <a href="/#contact" class="button">Parlons de votre besoin</a>
+        </section>
+      </div>
+    </div>
+  </article>
+</BaseLayout>
