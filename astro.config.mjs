@@ -12,13 +12,13 @@ const sitemapMeta = {
   '/diagnostic-application-metier': { priority: 0.8, changefreq: 'monthly' },
   '/articles': { priority: 0.7, changefreq: 'weekly' },
   '/audit-application-metier': { priority: 0.8, changefreq: 'monthly' },
-  '/quand-refondre-application-metier': { priority: 0.7, changefreq: 'monthly' },
-  '/budget-maintenance-logiciel-2027': { priority: 0.7, changefreq: 'monthly' },
-  '/ateliers-metiers': { priority: 0.6, changefreq: 'monthly' },
-  '/version-1': { priority: 0.6, changefreq: 'monthly' },
-  '/reproduire-outil-existant': { priority: 0.6, changefreq: 'monthly' },
-  '/feature-first': { priority: 0.6, changefreq: 'monthly' },
-  '/ia-quotidien-developpeuse': { priority: 0.6, changefreq: 'monthly' },
+  '/quand-refondre-application-metier': { priority: 0.7, changefreq: 'monthly', lastmod: '2026-11-30' },
+  '/budget-maintenance-logiciel-2027': { priority: 0.7, changefreq: 'monthly', lastmod: '2026-11-09' },
+  '/ateliers-metiers': { priority: 0.6, changefreq: 'monthly', lastmod: '2026-09-17' },
+  '/version-1': { priority: 0.6, changefreq: 'monthly', lastmod: '2026-09-17' },
+  '/reproduire-outil-existant': { priority: 0.6, changefreq: 'monthly', lastmod: '2026-10-22' },
+  '/feature-first': { priority: 0.6, changefreq: 'monthly', lastmod: '2026-10-27' },
+  '/ia-quotidien-developpeuse': { priority: 0.6, changefreq: 'monthly', lastmod: '2026-11-02' },
   '/plateforme-suivi-activite': { priority: 0.6, changefreq: 'monthly' },
   '/portail-clients': { priority: 0.6, changefreq: 'monthly' },
   '/outil-planification-equipes': { priority: 0.6, changefreq: 'monthly' },
@@ -44,6 +44,9 @@ export default defineConfig({
         if (meta) {
           item.priority = meta.priority;
           item.changefreq = meta.changefreq;
+          if ('lastmod' in meta) {
+            item.lastmod = meta.lastmod;
+          }
         }
         return item;
       },
